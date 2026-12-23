@@ -39,7 +39,7 @@
     "skill:check": "node src/skill.ts --check"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "@types/node": "24.19.5",
     "@toon-format/toon": "4.4.0",
     "@figma/rest-api-spec": "0.47.0",
