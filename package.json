@@ -24,7 +24,7 @@
     "README.md"
   ],
   "engines": {
-    "node": "v26.15.1"
+    "node": ">=22"
   },
   "volta": {
     "node": "24.24.0"
